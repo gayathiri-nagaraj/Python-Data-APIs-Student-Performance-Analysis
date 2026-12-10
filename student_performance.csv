@@ -1,0 +1,12 @@
+
+Student_ID,Name,Age,Department,Marks,Attendance
+101,Aarav,19,CSE,88,92
+102,Diya,20,ECE,76,85
+103,Kavin,19,CSE,95,96
+104,Meera,,IT,82,
+105,,20,ECE,105,78
+106,Rohan,19,IT,69,72
+107,Isha,21,CSE,91,89
+102,Diya,20,ECE,76,85
+108,Nila,20,IT,84,94
+109,Arjun,19,ECE,73,81

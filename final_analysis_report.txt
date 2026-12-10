@@ -1,0 +1,6 @@
+STUDENT PERFORMANCE ANALYSIS REPORT
+-----------------------------------
+Total Students: 9
+Average Marks: 82.25
+Highest Marks: 95.0
+Lowest Marks: 69.0
